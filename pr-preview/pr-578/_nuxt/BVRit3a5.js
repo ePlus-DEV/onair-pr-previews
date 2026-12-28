@@ -1,0 +1,1 @@
+import{B as e}from"./2nG8HHyu.js";function t(t=e()){let n=t;n&&!n.sp&&(n.sp=[])}export{t};
