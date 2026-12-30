@@ -1,0 +1,1 @@
+import{B as e}from"./RNIjCMHT.js";function t(t=e()){let n=t;n&&!n.sp&&(n.sp=[])}export{t};
