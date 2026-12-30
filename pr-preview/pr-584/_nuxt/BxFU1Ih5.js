@@ -1,0 +1,1 @@
+import{B as e}from"./HOtihuEs.js";function t(t=e()){let n=t;n&&!n.sp&&(n.sp=[])}export{t};
