@@ -1,1 +1,0 @@
-import{p as e}from"./BKVtbTa2.js";import{t}from"./GzLeulKM.js";import{at as n}from"#entry";async function r(t,n){return await e(n(t))}var i=()=>{let e=t();return n(`global-radio-provider-index`,()=>r(`/catalog/providers/index.json`,e))},a=()=>{let e=t();return n(`global-radio-apple-music`,()=>r(`/catalog/providers/apple-music.json`,e))};export{i as n,a as t};
